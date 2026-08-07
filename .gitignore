@@ -1,0 +1,82 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+pip-wheel-metadata/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Local runtime / generated
+temp/
+tmp/
+bin/
+*.log
+*.tmp
+
+# Normalized / processed media (local only)
+**/normalized_*.mp4
+**/processed_*.mp4
+
+# Model / cache dirs (downloaded at runtime)
+.cache/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+models/
+checkpoints/
+cache/
+
+# Hugging Face / Torch local caches (if ever created in-repo)
+huggingface/
+torch/
+hub/
+
+# Secrets / env
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+HF_TOKEN
+credentials.json
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Gradio / local server
+.gradio/
+flagged/
+
+# Test / coverage noise
+coverage.xml
+.coverage.*

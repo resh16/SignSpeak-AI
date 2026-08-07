@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" role="img" aria-label="Sign Speak AI">
+  <defs>
+    <linearGradient id="ss-bg" x1="6" y1="4" x2="34" y2="36" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2B82F6"/>
+      <stop offset="1" stop-color="#1557B0"/>
+    </linearGradient>
+  </defs>
+  <rect width="40" height="40" rx="11" fill="url(#ss-bg)"/>
+  <!-- signing hand -->
+  <path d="M14.2 25.5c0 3.2 2.1 5.2 5.5 5.2 3.6 0 5.9-2.2 5.9-5.6v-8.2c0-.7-.5-1.2-1.2-1.2s-1.2.5-1.2 1.2v2.1c0 .4-.3.7-.7.7s-.7-.3-.7-.7v-3.4c0-.7-.5-1.2-1.2-1.2s-1.2.5-1.2 1.2v3.4c0 .4-.3.7-.7.7s-.7-.3-.7-.7V14c0-.7-.5-1.2-1.2-1.2S16 13.3 16 14v7.8c0 .4-.3.7-.7.7s-.7-.3-.7-.7v-4.1c0-.7-.5-1.2-1.2-1.2s-1.2.5-1.2 1.2v7.8z" fill="#fff"/>
+  <!-- speak waves -->
+  <path d="M28.2 16.2c1.1 1.2 1.8 2.8 1.8 4.5s-.7 3.3-1.8 4.5" stroke="#fff" stroke-width="1.7" stroke-linecap="round"/>
+  <path d="M31.2 14c1.8 1.8 2.9 4.2 2.9 6.8s-1.1 5-2.9 6.8" stroke="#DCEBFF" stroke-width="1.7" stroke-linecap="round"/>
+</svg>
